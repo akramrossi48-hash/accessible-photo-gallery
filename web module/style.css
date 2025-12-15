@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#image {
+  width: 500px;
+  height: 300px;
+  margin: 20px auto;
+  border: 2px solid #000;
+  background-color: #eee;
+  background-size: cover;
+  background-position: center;
+  line-height: 300px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+figure img {
+  width: 120px;
+  height: 80px;
+  cursor: pointer;
+  border: 2px solid #333;
+}
